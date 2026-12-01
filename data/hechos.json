@@ -1,5 +1,57 @@
 [
   {
+    "exp": "2026053468",
+    "fecha": "30/11/2026 23:16",
+    "empresa": "2026   COMPAÑIA MINERA SAN IGNACIO DE MOROCOCHA S.A.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "MINERAS",
+    "snippet": "ACUERDO DE JUNTA DE ACREEDORES",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D0D22FA2-0000-C415-BEC1-DC7E1D11532F}",
+    "sector": "mineria",
+    "resumen": "ACUERDO DE JUNTA DE ACREEDORES",
+    "stamp": "oro",
+    "fetched_at": "2026-12-01T10:05:44.182417+00:00"
+  },
+  {
+    "exp": "2026053467",
+    "fecha": "30/11/2026 23:05",
+    "empresa": "16 VINCI COMPASS SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={50C82FA2-0000-C313-B9BC-C9574EB5A1EF}",
+    "sector": "otros",
+    "resumen": "16 VINCI COMPASS SOCIEDAD ADMINISTRADORA DE FONDOS S.A. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-01T10:05:44.470544+00:00"
+  },
+  {
+    "exp": "2026053467",
+    "fecha": "30/11/2026 23:05",
+    "empresa": "18 VINCI COMPASS SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={50C82FA2-0000-C313-B9BC-C9574EB5A1EF}",
+    "sector": "otros",
+    "resumen": "18 VINCI COMPASS SOCIEDAD ADMINISTRADORA DE FONDOS S.A. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-01T10:05:45.058360+00:00"
+  },
+  {
+    "exp": "2026053466",
+    "fecha": "30/11/2026 23:02",
+    "empresa": "53 EL DORADO ASSET MANAGEMENT SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B0C52FA2-0000-CB16-ABC8-668A6406B182}",
+    "sector": "otros",
+    "resumen": "53 EL DORADO ASSET MANAGEMENT SOCIEDAD ADMINISTRADORA DE FONDOS S.A. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-01T10:05:44.758891+00:00"
+  },
+  {
     "exp": "2026053464",
     "fecha": "30/11/2026 22:57",
     "empresa": "2026   VINCI COMPASS SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",

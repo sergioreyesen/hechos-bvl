@@ -1,5 +1,31 @@
 [
   {
+    "exp": "2026053692",
+    "fecha": "02/12/2026 10:53",
+    "empresa": "2026   FINANCIERA CREDINKA S.A. EN LIQUIDACION",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "FINANCIERAS",
+    "snippet": "Estados Financieros de Financiera Credinka SA en Liquidación al 30 de setiembre de 2026",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={607737A2-0000-C01E-923C-5D4DF0C2E8B2}",
+    "sector": "banca",
+    "resumen": "Estados Financieros de Financiera Credinka SA en Liquidación al 30 de setiembre de 2026",
+    "stamp": "azul",
+    "fetched_at": "2026-12-02T16:57:28.721073+00:00"
+  },
+  {
+    "exp": "2026053678",
+    "fecha": "02/12/2026 08:59",
+    "empresa": "53 PPX MINING CORP.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "MINERAS",
+    "snippet": "JUNIOR II PPX  completa transacción de cancelación de deuda mediante emisión de acciones (la “Liquidación de Deuda”) con RIVI Opportunity Fund LP (“RIVI”), mediante la emisión final de 5,543,642 acciones comunes de la Compañía (las “Acciones Comunes”),",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A00E37A2-0000-CD10-8291-E2A80E5BAF12}",
+    "sector": "mineria",
+    "resumen": "JUNIOR II PPX  completa transacción de cancelación de deuda mediante emisión de acciones (la “Liquidación de Deuda”) con RIVI Opportunity Fund LP (“RIVI”), mediante la emisión final de 5,543,642 acciones comunes de la Compañía (las “Acciones Comunes”),",
+    "stamp": "oro",
+    "fetched_at": "2026-12-02T16:57:28.847672+00:00"
+  },
+  {
     "exp": "2026053676",
     "fecha": "01/12/2026 23:46",
     "empresa": "2026   AC CAPITALES SOCIEDAD ADMINISTRADORA DE FONDOS DE INVERSION S.A.",

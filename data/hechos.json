@@ -1,5 +1,57 @@
 [
   {
+    "exp": "2026055409",
+    "fecha": "15/12/2026 10:22",
+    "empresa": "2026   ICBC PERU BANK",
+    "tipo": "21. EMISIONES DE VALORES POR OFERTA PÚBLICA O PRIVADA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B04C7AA2-0000-CE19-8BC3-12768A20D0D2}",
+    "sector": "otros",
+    "resumen": "2026   ICBC PERU BANK presentó: 21. EMISIONES DE VALORES POR OFERTA PÚBLICA O PRIVADA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-15T15:34:52.053488+00:00"
+  },
+  {
+    "exp": "2026055401",
+    "fecha": "15/12/2026 09:44",
+    "empresa": "22 BANCO DE CREDITO DEL PERU",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={60297AA2-0000-CE16-8FC1-3CFB8E18E27D}",
+    "sector": "otros",
+    "resumen": "22 BANCO DE CREDITO DEL PERU presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-15T15:34:52.206968+00:00"
+  },
+  {
+    "exp": "2026055397",
+    "fecha": "15/12/2026 08:55",
+    "empresa": "44 BANCO INTERNACIONAL DEL PERU S.A.A. - INTERBANK",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={60FC79A2-0000-C41C-B735-99B0DFA4A750}",
+    "sector": "otros",
+    "resumen": "44 BANCO INTERNACIONAL DEL PERU S.A.A. - INTERBANK presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-15T15:34:52.329249+00:00"
+  },
+  {
+    "exp": "2026055395",
+    "fecha": "15/12/2026 08:13",
+    "empresa": "55 SERVICIO DE AGUA POTABLE Y ALCANTARILLADO - SEDAPAL",
+    "tipo": "4. CAMBIOS EN EL DIRECTORIO Y GERENCIA GENERAL Y/O SUS ÓRGANOS EQUIVALENTES",
+    "categoria_smv": "SERVICIOS",
+    "snippet": "PUBLICOS Presentacion Carta Renuncia",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={40D679A2-0000-C71D-B0A2-B53D7473FF35}",
+    "sector": "otros",
+    "resumen": "PUBLICOS Presentacion Carta Renuncia",
+    "stamp": "verde",
+    "fetched_at": "2026-12-15T15:34:52.435686+00:00"
+  },
+  {
     "exp": "2026055392",
     "fecha": "14/12/2026 23:30",
     "empresa": "2026   CAJA MUNICIPAL DE AHORRO Y CREDITO DE AREQUIPA S.A.",

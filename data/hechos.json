@@ -1,5 +1,57 @@
 [
   {
+    "exp": "2026055843",
+    "fecha": "17/12/2026 13:04",
+    "empresa": "2026   FINANCIERA QAPAQ S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "FINANCIERAS",
+    "snippet": "Sesión de directorio de Diciembre y EEFF de noviembre 2026",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D02D85A2-0000-C51F-B731-F395C5D5CBAB}",
+    "sector": "banca",
+    "resumen": "Sesión de directorio de Diciembre y EEFF de noviembre 2026",
+    "stamp": "azul",
+    "fetched_at": "2026-12-17T18:31:25.137859+00:00"
+  },
+  {
+    "exp": "2026055832",
+    "fecha": "17/12/2026 12:16",
+    "empresa": "04 INTERFONDOS S.A. SOCIEDAD ADMINISTRADORA DE FONDOS",
+    "tipo": "EXCESOS A LOS LÍMITES DE INVERSIÓN E INVERSIONES NO PREVISTAS EN POLÍTICA DE INVERSIONES",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E00185A2-0000-CC20-8D2F-6685A01432E6}",
+    "sector": "otros",
+    "resumen": "04 INTERFONDOS S.A. SOCIEDAD ADMINISTRADORA DE FONDOS presentó: EXCESOS A LOS LÍMITES DE INVERSIÓN E INVERSIONES NO PREVISTAS EN POLÍTICA DE INVERSIONES.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-17T18:31:25.354771+00:00"
+  },
+  {
+    "exp": "2026055821",
+    "fecha": "17/12/2026 11:29",
+    "empresa": "16 SURA INVESTMENTS SOCIEDAD ADMINISTRADORA DE FONDOS S.A.C.",
+    "tipo": "CAMBIOS EN PROMOTORES DIRECTOS DE LA ADMINISTRADORA Y AGENTES COLOCADORES",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C0D684A2-0000-C31F-B9C1-D5A26508A392}",
+    "sector": "otros",
+    "resumen": "16 SURA INVESTMENTS SOCIEDAD ADMINISTRADORA DE FONDOS S.A.C. presentó: CAMBIOS EN PROMOTORES DIRECTOS DE LA ADMINISTRADORA Y AGENTES COLOCADORES.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-17T18:31:25.483027+00:00"
+  },
+  {
+    "exp": "2026055800",
+    "fecha": "17/12/2026 07:59",
+    "empresa": "29 BBVA ASSET MANAGEMENT S.A. SAF",
+    "tipo": "INICIO DE COLOCACIÓN DE CUOTAS DE LOS FONDOS E INICIO DE ACTIVIDADES/OPERACIONES",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E01684A2-0000-C21D-BD56-A4A90AB36FCA}",
+    "sector": "otros",
+    "resumen": "29 BBVA ASSET MANAGEMENT S.A. SAF presentó: INICIO DE COLOCACIÓN DE CUOTAS DE LOS FONDOS E INICIO DE ACTIVIDADES/OPERACIONES.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-17T18:31:25.604335+00:00"
+  },
+  {
     "exp": "2026055782",
     "fecha": "16/12/2026 19:25",
     "empresa": "2026   CREDICORP CAPITAL S.A. SOCIEDAD ADMINISTRADORA DE FONDOS",

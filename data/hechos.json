@@ -1,5 +1,18 @@
 [
   {
+    "exp": "2026056821",
+    "fecha": "25/12/2026 11:19",
+    "empresa": "2026   HIDROSTAL S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "INDUSTRIALES",
+    "snippet": "Informamos que la SMV ha denegdo la solicitud de registro del Aviso de la OPC y demás documentos de la OPC sobre las acciones de inversión de Hidrostal S.A. por considerar que subsisten observaciones",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={8000AEA2-0000-C71D-86A5-4048D04A59A2}",
+    "sector": "industrial",
+    "resumen": "Informamos que la SMV ha denegdo la solicitud de registro del Aviso de la OPC y demás documentos de la OPC sobre las acciones de inversión de Hidrostal S.A. por considerar que subsisten observaciones",
+    "stamp": "verde",
+    "fetched_at": "2026-12-25T19:23:25.863068+00:00"
+  },
+  {
     "exp": "2026056813",
     "fecha": "24/12/2026 18:43",
     "empresa": "2026   EL DORADO ASSET MANAGEMENT SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",

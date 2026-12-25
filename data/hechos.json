@@ -1,5 +1,44 @@
 [
   {
+    "exp": "2026056813",
+    "fecha": "24/12/2026 18:43",
+    "empresa": "2026   EL DORADO ASSET MANAGEMENT SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={7070AAA2-0000-CD10-9EEE-4378BF1821E4}",
+    "sector": "otros",
+    "resumen": "2026   EL DORADO ASSET MANAGEMENT SOCIEDAD ADMINISTRADORA DE FONDOS S.A. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-25T01:34:36.602838+00:00"
+  },
+  {
+    "exp": "2026056804",
+    "fecha": "24/12/2026 16:33",
+    "empresa": "43 BANCO INTERAMERICANO DE FINANZAS",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={F0F9A9A2-0000-CE14-B70D-26ACB75131E3}",
+    "sector": "otros",
+    "resumen": "43 BANCO INTERAMERICANO DE FINANZAS presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-25T01:34:36.992812+00:00"
+  },
+  {
+    "exp": "2026056802",
+    "fecha": "24/12/2026 16:03",
+    "empresa": "33 BLUM SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
+    "tipo": "EXCESOS A LOS LÍMITES DE INVERSIÓN E INVERSIONES NO PREVISTAS EN POLÍTICA DE INVERSIONES",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B0DDA9A2-0000-C619-A87D-D27DF7C3D52B}",
+    "sector": "otros",
+    "resumen": "33 BLUM SOCIEDAD ADMINISTRADORA DE FONDOS S.A. presentó: EXCESOS A LOS LÍMITES DE INVERSIÓN E INVERSIONES NO PREVISTAS EN POLÍTICA DE INVERSIONES.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-25T01:34:37.277303+00:00"
+  },
+  {
     "exp": "2026056794",
     "fecha": "24/12/2026 14:34",
     "empresa": "2026   ACRES SOCIEDAD ADMINISTRADORA DE FONDOS DE INVERSION S.A.",

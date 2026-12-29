@@ -1,5 +1,57 @@
 [
   {
+    "exp": "2026057127",
+    "fecha": "29/12/2026 15:42",
+    "empresa": "2026   INTERFONDOS S.A. SOCIEDAD ADMINISTRADORA DE FONDOS",
+    "tipo": "INICIO DE COLOCACIÓN DE CUOTAS DE LOS FONDOS E INICIO DE ACTIVIDADES/OPERACIONES",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={608AC3A2-0000-C81D-B101-E65D28AB7950}",
+    "sector": "otros",
+    "resumen": "2026   INTERFONDOS S.A. SOCIEDAD ADMINISTRADORA DE FONDOS presentó: INICIO DE COLOCACIÓN DE CUOTAS DE LOS FONDOS E INICIO DE ACTIVIDADES/OPERACIONES.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-29T20:53:15.266386+00:00"
+  },
+  {
+    "exp": "2026057094",
+    "fecha": "29/12/2026 13:18",
+    "empresa": "45 INVERSIONES CENTENARIO S.A.A.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B006C3A2-0000-C017-9440-A0E6909091CB}",
+    "sector": "otros",
+    "resumen": "45 INVERSIONES CENTENARIO S.A.A. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-29T20:53:15.632418+00:00"
+  },
+  {
+    "exp": "2026057093",
+    "fecha": "29/12/2026 13:08",
+    "empresa": "18 CENTENARIO DESARROLLO URBANO S.A.C.",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={20FEC2A2-0000-C51E-A19B-18E9AB5E2BE8}",
+    "sector": "otros",
+    "resumen": "18 CENTENARIO DESARROLLO URBANO S.A.C. presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-29T20:53:15.924627+00:00"
+  },
+  {
+    "exp": "2026057045",
+    "fecha": "29/12/2026 00:18",
+    "empresa": "08 LA JOYA MINING SOCIEDAD ANONIMA CERRADA",
+    "tipo": "OTROS HECHOS DE IMPORTANCIA",
+    "categoria_smv": "OTROS",
+    "snippet": "",
+    "pdf_url": "https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={803CC0A2-0000-C911-8D0B-A4C4C61C15C6}",
+    "sector": "otros",
+    "resumen": "08 LA JOYA MINING SOCIEDAD ANONIMA CERRADA presentó: OTROS HECHOS DE IMPORTANCIA.",
+    "stamp": "verde",
+    "fetched_at": "2026-12-29T20:53:16.221023+00:00"
+  },
+  {
     "exp": "2026057041",
     "fecha": "28/12/2026 20:52",
     "empresa": "2026   GRUPO CORIL SOCIEDAD ADMINISTRADORA DE FONDOS S.A.",
